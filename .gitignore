@@ -1,0 +1,39 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------- 数据库（启动时自动建表+种子数据，不提交二进制库） ----------
+*.db
+*.db-journal
+*.db-wal
+*.sqlite3
+
+# ---------- Node / 前端构建产物 ----------
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# ---------- AI 工作区数据（本地记忆与日志，不上传） ----------
+.workbuddy-ai/
+
+# ---------- IDE（保留可复用的运行/调试配置） ----------
+**/.idea/*
+!**/.idea/runConfigurations/
+!**/.idea/runConfigurations/*.xml
+**/.vscode/*
+!**/.vscode/extensions.json
+!**/.vscode/settings.json
+!**/.vscode/launch.json
+!**/.vscode/tasks.json
+
+# ---------- 系统与本地配置 ----------
+.DS_Store
+.env
+.env.local
+*.local

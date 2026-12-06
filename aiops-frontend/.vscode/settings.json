@@ -1,0 +1,18 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "files.eol": "\n",
+  "files.associations": {
+    "*.vue": "vue"
+  },
+  "tailwindCSS.classAttributes": ["class", ":class", "className"],
+  "tailwindCSS.experimental.classRegex": [],
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "vue.server.hybridMode": true,
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true
+  }
+}
